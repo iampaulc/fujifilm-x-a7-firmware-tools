@@ -1,0 +1,77 @@
+{
+  "source": "FWUP0022.DAT",
+  "sha256": "439e0dbe760ff02ba5b7585a0fa6736275757c4a26baa49fe2313d08bb7b1e59",
+  "kind": "LENGTH=",
+  "sections": [
+    {
+      "index": 0,
+      "headerOffset": 0,
+      "dataOffset": 256,
+      "length": 9018880,
+      "version": "C8131-v98",
+      "dvr": "1.33",
+      "flashOffset": 0,
+      "expectedSum": 1068758292,
+      "actualSum": 1068758292,
+      "sumMatches": true,
+      "headerLine": "LENGTH=9018880 C8131 VER=C8131-v98 DVR=1.33 SUM=1068758292 IPL PTBL SUB1 ND1",
+      "file": "section_00_0x100.bin"
+    },
+    {
+      "index": 1,
+      "headerOffset": 9019140,
+      "dataOffset": 9019392,
+      "length": 131072,
+      "version": "C8131-v98",
+      "dvr": "1.33",
+      "flashOffset": 0,
+      "expectedSum": 7567245,
+      "actualSum": 7567245,
+      "sumMatches": true,
+      "headerLine": "LENGTH=131072 C8131 VER=C8131-v98 DVR=1.33 SUM=7567245",
+      "file": "section_01_0x89a000.bin"
+    },
+    {
+      "index": 2,
+      "headerOffset": 9150469,
+      "dataOffset": 9150720,
+      "length": 4096,
+      "version": "C8131-v98",
+      "dvr": null,
+      "flashOffset": 0,
+      "expectedSum": 2388,
+      "actualSum": 2388,
+      "sumMatches": true,
+      "headerLine": "LENGTH=4096  C8131 VER=C8131-v98 SUM=2388",
+      "file": "section_02_0x8ba100.bin"
+    },
+    {
+      "index": 3,
+      "headerOffset": 9154821,
+      "dataOffset": 9155072,
+      "length": 993027,
+      "version": "C8131-v98",
+      "dvr": "1.33",
+      "flashOffset": 0,
+      "expectedSum": 98410004,
+      "actualSum": 98410004,
+      "sumMatches": true,
+      "headerLine": "LENGTH=993027 C8131 VER=C8131-v98 DVR=1.33 SUM=98410004",
+      "file": "section_03_0x8bb200.bin"
+    },
+    {
+      "index": 4,
+      "headerOffset": 10148103,
+      "dataOffset": 10148352,
+      "length": 17840128,
+      "version": "C8131-v98",
+      "dvr": "1.33",
+      "flashOffset": 31457280,
+      "expectedSum": 1601122028,
+      "actualSum": 1601122124,
+      "sumMatches": false,
+      "headerLine": "LENGTH=17840128 C8131 VER=C8131-v98 DVR=1.33 SUM=1601122028 OFFSET=31457280",
+      "file": "section_04_0x9ada00.bin"
+    }
+  ]
+}
